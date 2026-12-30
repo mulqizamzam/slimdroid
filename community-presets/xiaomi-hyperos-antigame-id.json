@@ -1,0 +1,25 @@
+{
+  "format": "slimdroid-preset-v1",
+  "app": "Slimdroid",
+  "exported_at": "2026-12-28 12:00:00",
+  "preset": {
+    "id": "community_xiaomi_antigame_id",
+    "name": "Xiaomi / HyperOS Anti-Game & Auto-Install Killer (ID)",
+    "subtitle": "Hapus game bawaan GetApps + matikan sumber iklan & auto-install",
+    "description": "Preset aman untuk Xiaomi / Redmi / POCO (HyperOS 1/2/3 & MIUI). Menghapus Xiaomi Game Center, GetApps (mipicks), MSA iklan sistem, Analytics, dan semua game yang terdeteksi otomatis tanpa menyentuh layanan inti.",
+    "target_brands": ["xiaomi"],
+    "packages": [
+      "com.xiaomi.glgm",
+      "com.xiaomi.mipicks",
+      "com.miui.msa.global",
+      "com.miui.analytics",
+      "com.xiaomi.joyose.gamecenter",
+      "com.miui.android.fashiongallery",
+      "com.xiaomi.payment",
+      "com.mipay.wallet.id",
+      "com.miui.miservice"
+    ],
+    "include_auto_detected_games": true,
+    "is_custom": true
+  }
+}

@@ -1,0 +1,17 @@
+# Rust build artifacts
+/target
+**/*.rs.bk
+*.pdb
+
+# Packaged macOS / release outputs
+/dist
+
+# macOS / Editor clutter
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*.tmp
+.vscode/
+.idea/
+.pctx/

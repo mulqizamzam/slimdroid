@@ -1,0 +1,30 @@
+{
+  "format": "slimdroid-preset-v1",
+  "app": "Slimdroid",
+  "exported_at": "2026-12-28 12:00:00",
+  "preset": {
+    "id": "community_xiaomi_hyperos_safe",
+    "name": "Xiaomi HyperOS Daily Safe Clean",
+    "subtitle": "Bersihkan bloatware iklan, browser, video & layanan opsional HyperOS",
+    "description": "Preset harian super aman untuk pengguna Xiaomi / Redmi / POCO yang ingin baterai lebih hemat & bebas iklan sistem, sambil menjaga Kamera, Galeri, Security Center, dan Dual Apps 100% utuh.",
+    "target_brands": ["xiaomi"],
+    "packages": [
+      "com.miui.msa.global",
+      "com.miui.analytics",
+      "com.xiaomi.mipicks",
+      "com.xiaomi.glgm",
+      "com.mi.globalbrowser",
+      "com.miui.videoplayer",
+      "com.miui.player",
+      "com.miui.android.fashiongallery",
+      "com.miui.yellowpage",
+      "com.miui.miservice",
+      "com.miui.bugreport",
+      "com.facebook.services",
+      "com.facebook.system",
+      "com.facebook.appmanager"
+    ],
+    "include_auto_detected_games": false,
+    "is_custom": true
+  }
+}

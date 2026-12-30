@@ -1,0 +1,28 @@
+{
+  "format": "slimdroid-preset-v1",
+  "app": "Slimdroid",
+  "exported_at": "2026-12-28 12:00:00",
+  "preset": {
+    "id": "community_transsion_clean",
+    "name": "Infinix / Tecno / Itel (Transsion) Safe Clean",
+    "subtitle": "Hapus AHA Games, Palm Store, Phoenix Browser & iklan XOS/HiOS",
+    "description": "Preset aman untuk HP Infinix, Tecno, dan Itel (XOS / HiOS / itel OS). Menghapus AHA Games, Palm Store, Phoenix Browser, Boomplay, dan bloatware iklan tanpa menyentuh XOS/HiOS Launcher.",
+    "target_brands": ["transsion"],
+    "packages": [
+      "com.transsion.aha.games",
+      "com.transsion.sk",
+      "com.transsion.phoenix",
+      "com.transsion.wezone",
+      "com.transsion.carlcare",
+      "com.afmobi.boomplayer",
+      "com.transsion.magazineservice.hios",
+      "com.transsion.magazineservice.xos",
+      "com.transsion.aivoiceassistant",
+      "com.facebook.services",
+      "com.facebook.system",
+      "com.facebook.appmanager"
+    ],
+    "include_auto_detected_games": true,
+    "is_custom": true
+  }
+}

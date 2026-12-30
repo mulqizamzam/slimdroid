@@ -1,0 +1,27 @@
+{
+  "format": "slimdroid-preset-v1",
+  "app": "Slimdroid",
+  "exported_at": "2026-12-28 12:00:00",
+  "preset": {
+    "id": "community_samsung_oneui_safe",
+    "name": "Samsung Galaxy One UI Safe Clean",
+    "subtitle": "Bersihkan Samsung Free, Gaming Hub, AR Zone, AppCloud & Bixby opsional",
+    "description": "Preset aman untuk Samsung Galaxy One UI 4/5/6/7. Tidak menyentuh Knox, Samsung Pass, One UI Home, ataupun layanan Google inti.",
+    "target_brands": ["samsung"],
+    "packages": [
+      "com.samsung.android.game.gamehome",
+      "com.samsung.android.app.spage",
+      "com.samsung.android.bixby.agent",
+      "com.samsung.android.arzone",
+      "com.aura.oobe.samsung",
+      "com.aura.oobe.samsung.gl",
+      "com.samsung.android.kidsinstaller",
+      "com.samsung.android.mapsagent",
+      "com.facebook.services",
+      "com.facebook.system",
+      "com.facebook.appmanager"
+    ],
+    "include_auto_detected_games": false,
+    "is_custom": true
+  }
+}
